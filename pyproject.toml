@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cise-tsad"
+version = "1.0.0"
+description = "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["cise*"]
