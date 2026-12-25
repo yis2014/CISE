@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use CISE in your research, please cite the preprint below."
+type: software
+title: "CISE"
+authors:
+  - given-names: Demao
+    family-names: Zhao
+repository-code: "https://github.com/yis2014/CISE"
+license: MIT
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation"
+  authors:
+    - given-names: Demao
+      family-names: Zhao
+  year: 2026
+  notes: "arXiv:2612.40863 [cs.LG]"
+  url: "https://arxiv.org/abs/2612.40863"

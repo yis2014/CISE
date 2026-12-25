@@ -1,6 +1,8 @@
 # CISE: Time Series Anomaly Detection as Constrained Initial State Estimation
 
-Official open-source implementation of **CISE** (*Time Series Anomaly Detection as Constrained Initial State Estimation*).
+**Demao Zhao** · [arXiv:2612.40863](https://arxiv.org/abs/2612.40863) · [PDF](https://arxiv.org/pdf/2612.40863) · [Citation](#citation)
+
+Official implementation of **CISE**, an unsupervised method for time series anomaly detection.
 
 <p align="center">
   <img src="assets/framework.jpg" width="96%" alt="CISE Architecture Overview"/>
@@ -123,9 +125,26 @@ CISE/
 │   └── evaluate_cross_entity.py     # Leave-one-group-out cross-entity transfer runner
 ├── tests/
 │   └── test_cise.py                 # Unit tests (orthogonal split, causality, edge cases)
+├── CITATION.cff                     # Software metadata and preferred paper citation
 ├── LICENSE
 ├── pyproject.toml
 └── requirements.txt
+```
+
+## Citation
+
+If you use CISE in your research, please cite the [preprint](https://arxiv.org/abs/2612.40863).
+
+```bibtex
+@misc{zhao2026cisetimeseriesanomaly,
+  title         = {{CISE}: Time Series Anomaly Detection as Constrained Initial State Estimation},
+  author        = {Demao Zhao},
+  year          = {2026},
+  eprint        = {2612.40863},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.40863}
+}
 ```
 
 ## License
